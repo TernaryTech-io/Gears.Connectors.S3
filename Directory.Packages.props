@@ -1,0 +1,11 @@
+<Project>
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+    <!-- The Gears.Core package local builds use. The pipelines use the latest one (eng/publish.sh). -->
+    <GearsCoreVersion>0.1.1-feature-publish-pipeline.2</GearsCoreVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageVersion Include="Gears.Core" Version="$(GearsCoreVersion)" />
+    <PackageVersion Include="AWSSDK.S3" Version="4.0.104.11" />
+  </ItemGroup>
+</Project>
