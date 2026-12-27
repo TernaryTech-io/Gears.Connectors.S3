@@ -8,6 +8,8 @@
   <PropertyGroup>
     <RootNamespace>Gears.Connectors.S3</RootNamespace>
     <Description>The Gears S3 connector: S3-compatible buckets as connected storage, with their credentials, a bucket picker and nodes.</Description>
+    <!-- The tests are a project of their own, below this one. -->
+    <DefaultItemExcludes>$(DefaultItemExcludes);tests/**</DefaultItemExcludes>
   </PropertyGroup>
 
   <ItemGroup>
